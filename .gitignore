@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Web
+node_modules/
+.DS_Store
+dist/
+.npm/
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
